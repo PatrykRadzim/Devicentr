@@ -5,9 +5,7 @@ import com.devicentr.model.expense.ExpenseDTO;
 import com.devicentr.model.expense.ExpenseDTOMapper;
 import com.devicentr.repository.ExpenseRepository;
 import lombok.AllArgsConstructor;
-import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
-import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
 
